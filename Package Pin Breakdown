@@ -1,0 +1,30 @@
+Package Pin Placements
+
+Green Mountain Semiconductor chose the chip to package pinout, it was mostly on physical location
+
+On the upper pads have a bondwire connection to the upper package and then along the sides and the bottom
+
+The bondwires cannot cross each other otherwise it'll cause a short circuit between signals or the power rail.
+
+Package to socket pinout: The socket was designed so that the chip fits symmetrically
+
+There is a break-out board for the socket and they have a PCB to route the pins from the break out board to a ribbon cable to then a test platform
+
+To use or test this chip, it goes into a socket, like a holder.
+
+Power Domain
+
+There are multitude of supplies; V18, VDD, VDDF, VDDM, as well as back gate biases and array supplies. We should be good with just 2 supplies.
+1.8V - I/Os & 0.8V - internal
+
+V18 - 1.8V
+
+VDD - 1.8V
+
+VDDF - 0.8V
+
+VDDM - 0.8V
+
+1.8V and 0.8V will need to be supplied to the chip (we need to create)
+
+Level shifters internally to move data from 1.8V to 0.8V, as long as we are driving and receiving 1.8V it should be.
